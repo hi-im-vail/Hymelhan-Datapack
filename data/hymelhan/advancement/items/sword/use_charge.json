@@ -1,0 +1,24 @@
+{
+  "criteria": {
+    "hit_mob": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "player": {
+          "equipment": {
+            "mainhand": {
+              "components": {
+                "minecraft:custom_data": {
+                  "sword": true,
+                  "poison": true
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "hymelhan:items/sword/use_charge"
+  }
+}

@@ -1,0 +1,9 @@
+execute at @e[type=marker,tag=light_temple.center_pos] facing entity @n[type=marker,tag=light_temple.particle_emit_enabled,sort=random,limit=1] eyes run particle minecraft:wax_on ~ ~ ~ ^ ^1250000 ^10000000 0.00002 0 force
+execute at @e[type=marker,tag=light_temple.center_pos] facing entity @n[type=marker,tag=light_temple.particle_emit_enabled,sort=random,limit=1] eyes run particle minecraft:wax_on ~ ~ ~ ^ ^1250000 ^10000000 0.00002 0 force
+execute at @e[type=marker,tag=light_temple.center_pos] facing entity @n[type=marker,tag=light_temple.particle_emit_enabled,sort=random,limit=1] eyes run particle minecraft:wax_on ~ ~ ~ ^ ^1250000 ^10000000 0.00002 0 force
+execute at @e[type=marker,tag=light_temple.center_pos] facing entity @n[type=marker,tag=light_temple.particle_emit_enabled,sort=random,limit=1] eyes run particle minecraft:wax_on ~ ~ ~ ^ ^1250000 ^10000000 0.00002 0 force
+execute at @e[type=marker,tag=light_temple.center_pos] facing entity @n[type=marker,tag=light_temple.particle_emit_enabled,sort=random,limit=1] eyes run particle minecraft:wax_on ~ ~ ~ ^ ^1250000 ^10000000 0.00002 0 force
+execute at @e[type=marker,tag=light_temple.center_pos] facing entity @n[type=marker,tag=light_temple.particle_emit_enabled,sort=random,limit=1] eyes run particle minecraft:wax_on ~ ~ ~ ^ ^1250000 ^10000000 0.00002 0 force
+execute at @e[type=marker,tag=light_temple.center_pos] facing entity @n[type=marker,tag=light_temple.particle_emit_enabled,sort=random,limit=1] eyes run particle minecraft:wax_on ~ ~ ~ ^ ^1250000 ^10000000 0.00002 0 force
+execute at @e[type=marker,tag=light_temple.center_pos] facing entity @n[type=marker,tag=light_temple.particle_emit_enabled,sort=random,limit=1] eyes run particle minecraft:wax_on ~ ~ ~ ^ ^1250000 ^10000000 0.00002 0 force
+execute if score #timer local.light_temple.anim_time matches 775..850 run schedule function hymelhan:locations/pois/moerwen/light_temple/yellow_beams 1

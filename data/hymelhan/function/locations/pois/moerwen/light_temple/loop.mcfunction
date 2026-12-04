@@ -1,0 +1,1 @@
+execute as @e[type=marker,tag=light_temple.center_pos] at @s run function hymelhan:locations/pois/moerwen/light_temple/tick

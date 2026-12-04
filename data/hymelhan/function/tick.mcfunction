@@ -8,3 +8,5 @@ execute as @a[nbt={SelectedItem:{id:"minecraft:crossbow",count:1,components:{"mi
 execute as @a store result score @s global.player.health run data get entity @s Health
 
 execute as @a if score @s settings matches 1.. run function hymelhan:global/settings/trigger
+
+execute store result score #time global.daytime run time query daytime

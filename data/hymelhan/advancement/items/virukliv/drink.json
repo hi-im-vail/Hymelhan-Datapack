@@ -15,7 +15,6 @@
     }
   },
   "rewards": {
-    "experience": 5,
     "function": "hymelhan:items/virukliv/drink"
   }
 }

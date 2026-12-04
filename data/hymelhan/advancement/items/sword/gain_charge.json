@@ -1,0 +1,27 @@
+{
+  "criteria": {
+    "kill_mob": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "killing_blow": {
+          "source_entity": {
+            "equipment": {
+              "mainhand": {
+                "components": {
+                  "minecraft:custom_data": {
+                    "sword": true,
+                    "poison": false
+                  }
+                }
+              }
+            }
+          },
+          "is_direct": true
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "hymelhan:items/sword/gain_charge"
+  }
+}

@@ -1,0 +1,1 @@
+$function hymelhan:items/sword/display_charge/$(poison_charges)

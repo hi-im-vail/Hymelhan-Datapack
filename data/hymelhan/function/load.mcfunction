@@ -73,3 +73,10 @@ scoreboard objectives add intro_length dummy
 scoreboard players set @e[tag=intro_cutscene.pos,type=marker] intro_length 2300
 
 scoreboard objectives add fast_travel_launch dummy
+
+scoreboard objectives add local.light_temple.beam_time dummy
+scoreboard objectives add local.light_temple.anim_time dummy
+scoreboard objectives add global.daytime dummy
+
+scoreboard objectives add global.items.sword.poison_charges dummy
+
