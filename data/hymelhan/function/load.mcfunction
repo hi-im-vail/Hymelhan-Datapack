@@ -78,5 +78,6 @@ scoreboard objectives add local.light_temple.beam_time dummy
 scoreboard objectives add local.light_temple.anim_time dummy
 scoreboard objectives add global.daytime dummy
 
-scoreboard objectives add global.items.sword.poison_charges dummy
+scoreboard objectives add global.items.veinsplinter.poison_charges dummy
 
+scoreboard players enable @a settings
