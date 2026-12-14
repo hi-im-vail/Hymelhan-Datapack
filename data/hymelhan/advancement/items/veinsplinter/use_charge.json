@@ -1,0 +1,24 @@
+{
+  "criteria": {
+    "kill_mob": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "player": {
+          "equipment": {
+            "mainhand": {
+              "components": {
+                "minecraft:custom_data": {
+                  "veinsplinter": true,
+                  "poison": true
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "hymelhan:items/veinsplinter/use_charge"
+  }
+}

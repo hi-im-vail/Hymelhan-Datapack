@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:diamond",
+      "count": 1
+    },
+    "title": {
+      "text": "Legendary Equipment",
+      "color": "red"
+    },
+    "description": {
+      "text": "There are hundreds of powerful ancient artifacts hidden throughout the realm. How many will you discover, and how many will you put to use?",
+      "color": "green"
+    },
+    "background": "minecraft:textures/block/blackstone.png",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "enter": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "rewards": {
+  }
+}

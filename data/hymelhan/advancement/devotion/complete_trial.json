@@ -6,11 +6,11 @@
     },
     "title": {
       "text": "Devotee",
-      "color": "aqua"
+      "color": "yellow"
     },
     "description": {
       "text": "\"Up became down. Left turned to right. Great became small. All was changed.\" - Completed a Divine Trial.",
-      "color": "green"
+      "color": "gray"
     },
     "show_toast": true,
     "announce_to_chat": true,

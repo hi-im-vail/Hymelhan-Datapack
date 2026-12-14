@@ -6,11 +6,11 @@
     },
     "title": {
       "text": "Enlightened",
-      "color": "aqua"
+      "color": "yellow"
     },
     "description": {
       "text": "\"Life became good. Good became evil. Light still shone, uncaring.\" - Completed half of the Divine's Trials.",
-      "color": "green"
+      "color": "gray"
     },
     "show_toast": true,
     "announce_to_chat": true,

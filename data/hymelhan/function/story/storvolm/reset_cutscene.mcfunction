@@ -9,7 +9,7 @@ tag @a[tag=intro_cutscene.play] remove intro_cutscene.play
 setblock 1375 141 1305 minecraft:purpur_pillar[axis=y]
 
 # Reset player count
-scoreboard players set #tag_count player_count 0
+scoreboard players reset #tag_count player_count
 setblock 555 232 -6572 minecraft:redstone_block
 
 # Kill balls

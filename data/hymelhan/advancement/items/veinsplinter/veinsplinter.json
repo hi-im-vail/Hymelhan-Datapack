@@ -1,0 +1,44 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:diamond_sword",
+      "components": {
+        "minecraft:item_model": "veinsplinter_active"
+      },
+      "count": 1
+    },
+    "title": {
+      "text": "Veinsplinter",
+      "color": "#e38a0d"
+    },
+    "description": {
+      "text": "Crafted to harvest and recycle blood for harm, this blade was not supposed to survive. - Unlocked Crafting Recipe for Veinsplinter",
+      "color": "gray"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "parent": "hymelhan:items/fabled_weapons",
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:tick",
+      "conditions": {
+        "player": {
+          "equipment": {
+            "mainhand": {
+              "predicates": {
+                "minecraft:custom_data": {
+                  "veinsplinter": true
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "hymelhan:items/veinsplinter/get"
+  }
+}

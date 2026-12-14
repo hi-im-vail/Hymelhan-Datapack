@@ -6,11 +6,11 @@
     },
     "title": {
       "text": "True Devotee",
-      "color": "aqua"
+      "color": "yellow"
     },
     "description": {
       "text": "\"Nothing became everything. Dust became life. The realm was formed.\" - Completed all of a god's Divine Trials.",
-      "color": "green"
+      "color": "gray"
     },
     "show_toast": true,
     "announce_to_chat": true,

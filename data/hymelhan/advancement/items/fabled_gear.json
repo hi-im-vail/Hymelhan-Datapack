@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:shield",
+      "count": 1
+    },
+    "title": {
+      "text": "Fabled Gear",
+      "color": "red"
+    },
+    "description": {
+      "text": "Some strange artifacts are crafted with impossibly strong powers and abilities. Utilize them to your will.",
+      "color": "gray"
+    },
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "parent": "hymelhan:items/root",
+  "criteria": {
+    "enter": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "rewards": {
+  }
+}

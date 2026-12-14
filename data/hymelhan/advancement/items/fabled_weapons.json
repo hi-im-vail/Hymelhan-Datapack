@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:netherite_sword",
+      "count": 1
+    },
+    "title": {
+      "text": "Fabled Weapons",
+      "color": "red"
+    },
+    "description": {
+      "text": "There are weapons forged far stronger than a standard sword, hidden away under lock and key. If you used wielded them to your advantage, you could defeat beings far stronger than your own.",
+      "color": "gray"
+    },
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "parent": "hymelhan:items/root",
+  "criteria": {
+    "enter": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "rewards": {
+  }
+}

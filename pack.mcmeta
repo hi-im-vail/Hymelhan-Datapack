@@ -236,6 +236,10 @@
 			{
 				"namespace": "minecraft",
 				"path": "recipe/shield"
+			},
+			{
+				"namespace": "minecraft",
+				"path": "advancement"
 			}
 		]
 	}

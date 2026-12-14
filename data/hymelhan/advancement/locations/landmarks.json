@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:filled_map",
+      "count": 1
+    },
+    "title": {
+      "text": "Landmarks",
+      "color": "light_purple"
+    },
+    "description": {
+      "text": "So much history, scattered so far across the realm... will you find it all?",
+      "color": "gray"
+    },
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "parent": "hymelhan:locations/root",
+  "criteria": {
+    "enter": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "rewards": {
+  }
+}

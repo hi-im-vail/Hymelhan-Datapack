@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:grass_block",
+      "count": 1
+    },
+    "title": {
+      "text": "Hymelhan",
+      "color": "dark_green"
+    },
+    "description": {
+      "text": "What remains of this realm calls out to you in strange, resonating whispers. What will you find within?",
+      "color": "green"
+    },
+    "background": "minecraft:textures/block/coarse_dirt.png",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "enter": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "rewards": {
+  }
+}

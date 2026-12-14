@@ -1,0 +1,44 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:command_block",
+      "components": {
+        "minecraft:item_model": "virukliv"
+      },
+      "count": 1
+    },
+    "title": {
+      "text": "Viruk'Liv",
+      "color": "yellow"
+    },
+    "description": {
+      "text": "A potion made to ascend to godhood... a disgrace to us all. - Unlocked Recipe for Viruk'Liv",
+      "color": "gray"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "parent": "hymelhan:items/fabled_gear",
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:tick",
+      "conditions": {
+        "player": {
+          "equipment": {
+            "mainhand": {
+              "predicates": {
+                "minecraft:custom_data": {
+                  "virukliv": true
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "hymelhan:items/virukliv/get"
+  }
+}

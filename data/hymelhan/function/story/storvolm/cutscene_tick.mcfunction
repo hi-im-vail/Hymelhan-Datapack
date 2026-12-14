@@ -93,7 +93,9 @@ execute if score @s intro_cutscene matches 2110..2110 run tellraw @s[tag=intro_c
 execute if score @s intro_cutscene matches 2110..2110 run playsound block.note_block.bit master @s ~ ~ ~ 1 1
 execute if score @s intro_cutscene matches 2250..2250 run tellraw @s[tag=intro_cutscene.play] ["",{"text":"[ReizenAI]:","bold":true,"color":"light_purple"},{"text":" Attempt success. Transmitting coordinates…","color":"white"}]
 execute if score @s intro_cutscene matches 2250..2250 run playsound block.note_block.bit master @s ~ ~ ~ 1 1
-execute if score @s intro_cutscene matches 2280..2280 run give @s compass[custom_name='[{"text":"ven\'dehren compass (real)","italic":false}]']
+execute if score @s intro_cutscene matches 2280..2280 run give @s compass[lodestone_tracker={target:{dimension:"minecraft:overworld",pos:[I;-30,69,2960]},tracked:false},item_model="amethyst_compass",custom_name='{"color":"gray","italic":false,"text":"Reizen Locator x0.12","underlined":true}',lore=['"You have received orders from "','"Ven\'Eihn command to return to "','"the capital immediately. This"','"locator points directy towards"','"your ordered destination."','" "','{"color":"gray","italic":false,"text":"Trinket"}']] 1
+
+execute if score @s intro_cutscene matches 2280..2280 run function hymelhan:story/storvolm/cutscene_end
 
 execute if score @s intro_cutscene >= @e[tag=intro_cutscene.pos,limit=1] intro_length run function hymelhan:story/storvolm/reset_cutscene
 

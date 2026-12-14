@@ -4,6 +4,7 @@ tag @a add intro_cutscene.play
 gamemode spectator @a[tag=intro_cutscene.play]
 scoreboard players reset @a intro_cutscene
 function hymelhan:story/storvolm/cutscene_loop
+scoreboard players reset #tag_count player_count
 execute as @a run scoreboard players add #tag_count player_count 1
 
 # Set block to purpur for beacon

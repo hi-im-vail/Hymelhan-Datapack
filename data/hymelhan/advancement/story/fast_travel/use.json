@@ -5,12 +5,12 @@
       "count": 1
     },
     "title": {
-      "text": "Devotee",
-      "color": "aqua"
+      "text": "Ascendence",
+      "color": "blue"
     },
     "description": {
       "text": "To reach such heights, to see the realm from above. It feels good, does it not? Powerful? - Utilized the Reizen Travel Network.",
-      "color": "green"
+      "color": "gray"
     },
     "show_toast": true,
     "announce_to_chat": true,

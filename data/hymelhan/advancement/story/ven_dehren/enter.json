@@ -6,11 +6,11 @@
     },
     "title": {
       "text": "Remains of Ven'Eihn",
-      "color": "aqua"
+      "color": "yellow"
     },
     "description": {
       "text": "This place was once the realm's greatest center of sorcery and magic. Now, it's sorrowed halls lay empty. - Returned to Ven'Dehren.",
-      "color": "green"
+      "color": "gray"
     },
     "show_toast": true,
     "announce_to_chat": true,

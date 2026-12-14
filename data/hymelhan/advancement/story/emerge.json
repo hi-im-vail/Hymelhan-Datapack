@@ -10,7 +10,7 @@
     },
     "description": {
       "text": "It's raining... people? - Awoke from Skysleep",
-      "color": "green"
+      "color": "gray"
     },
     "show_toast": true,
     "announce_to_chat": true,
