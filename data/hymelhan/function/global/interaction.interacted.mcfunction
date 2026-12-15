@@ -1,4 +1,8 @@
+# revoke interaction advancement
 advancement revoke @s only hymelhan:global.interaction.interacted
+
+
+# run functions based on interaction tags
 
 execute as @n[type=interaction,tag=global.enchantment_table.pos] at @s run function hymelhan:enchantments/enchanting/enchant_item/add_item/check
 
@@ -8,4 +12,6 @@ execute as @n[type=interaction,tag=lobby.text.discord,nbt={interaction:{}}] at @
 
 execute as @n[type=interaction,tag=dia.therk.q1,nbt={interaction:{}}] run setblock 1420 13 1315 redstone_block
 
+
+# reset interaction data
 execute as @e[type=interaction,distance=..10] run data remove entity @s interaction
