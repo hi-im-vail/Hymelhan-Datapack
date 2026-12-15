@@ -13,12 +13,11 @@ jobs:
         uses: actions/checkout@v4
 
       - name: use STFP
-        uses: wlixcc/SFTP-Deploy-Action@v1.2.6
+        uses: appleboy/scp-action@v1
         with:
-          server: ${{ secrets.SFTP_HOST }}
-          port: ${{ secrets.SFTP_PORT }}
+          host: ${{ secrets.SFTP_HOST }}
           username: ${{ secrets.SFTP_USER }}
           password: ${{ secrets.SFTP_PASSWORD }}
-          local_path: "./*"
-          remote_path: "hysteria/datapacks/Hymelhan_Datapack"
-          sftp_only: true
+          port: ${{ secrets.SFTP_PORT }}
+          source: "*"
+          target: "hysteria/datapacks/Hymelhan_Datapack"
