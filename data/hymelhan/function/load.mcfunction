@@ -81,3 +81,5 @@ scoreboard objectives add global.daytime dummy
 scoreboard objectives add global.items.veinsplinter.poison_charges dummy
 
 scoreboard players enable @a settings
+
+# this is a test to see if it actually updates shockbyte yay
