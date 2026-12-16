@@ -13,11 +13,16 @@ jobs:
         uses: actions/checkout@v4
 
       - name: use STFP
-        uses: appleboy/scp-action@v1
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
-          host: ${{ secrets.SFTP_HOST }}
+          server: ${{ secrets.SFTP_HOST }}
+          port: ${{ secrets.SFTP_PORT }}
           username: ${{ secrets.SFTP_USER }}
           password: ${{ secrets.SFTP_PASSWORD }}
-          port: ${{ secrets.SFTP_PORT }}
-          source: "*"
-          target: "hysteria/datapacks/Hymelhan_Datapack"
+          protocol: sftp
+          local-dir: ./
+          server-dir: ./hysteria/datapacks/Hymelhan_Datapack/
+          exclude: |
+            **/.git*
+            **/.git*/**
+            .github/**
